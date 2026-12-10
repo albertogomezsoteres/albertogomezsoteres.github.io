@@ -30,6 +30,18 @@
   }), { rootMargin: '0px 0px -20% 0px' });
   setTimeout(() => document.querySelectorAll('main section').forEach(s => lit.observe(s)), reduce ? 0 : 600);
 
+  // Copy the email address, with a short confirmation on the button.
+  const copyBtn = document.getElementById('copy');
+  if (copyBtn) copyBtn.addEventListener('click', async () => {
+    const label = copyBtn.querySelector('span');
+    try {
+      await navigator.clipboard.writeText('alberto.gomezsoteres@duke.edu');
+      copyBtn.dataset.done = ''; label.textContent = 'Copied';
+    } catch { label.textContent = 'Select to copy'; }
+    clearTimeout(copyBtn._t);
+    copyBtn._t = setTimeout(() => { delete copyBtn.dataset.done; label.textContent = 'Copy'; }, 2000);
+  });
+
   // Local time in Durham, for the footer.
   const clock = document.getElementById('clock');
   const tick = () => {

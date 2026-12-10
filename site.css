@@ -75,7 +75,7 @@ main{padding:clamp(64px,12vh,112px) 0 72px}
 
 .links{margin-top:auto;padding-top:40px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
 .cv{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:16px}
-.cv svg,.all svg,.card h3 svg,.mailbig svg{width:16px;height:16px;flex:none;transition:transform .45s var(--out)}
+.cv svg,.all svg,.card h3 svg{width:16px;height:16px;flex:none;transition:transform .45s var(--out)}
 .cv:hover svg,.all:hover svg{transform:translate(3px,-3px)}
 .icons{display:flex;gap:6px;margin-left:-10px}
 .icons a{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--soft);transition:color .25s,background-color .25s,transform .45s var(--out)}
@@ -141,13 +141,28 @@ section.lit h2.sh::after{transform:scaleX(1)}
 
 /* contact */
 #contact{padding-bottom:8px}
-.hello{font-size:clamp(19px,1.6vw,21px);color:var(--soft)}
-.mailbig{display:inline-flex;align-items:center;gap:14px;margin-top:14px;font-size:clamp(24px,2.7vw,36px);font-weight:600;letter-spacing:-.025em;line-height:1.2;overflow-wrap:anywhere}
-.mailbig span{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;padding-bottom:4px;transition:background-size .6s var(--out)}
-.mailbig svg{width:clamp(20px,2vw,28px);height:clamp(20px,2vw,28px)}
-.mailbig:hover{color:var(--blue)}
-.mailbig:hover span{background-size:100% 2px}
-.mailbig:hover svg{transform:translate(4px,-4px)}
+.hello{font-size:clamp(18px,1.5vw,20px);line-height:1.6;color:var(--soft);max-width:52ch}
+.reach{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
+.reach li{position:relative;border-bottom:1px solid var(--line)}
+.reach a{display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:20px;padding:18px 14px;margin:6px -14px;border-radius:16px;transition:background-color .3s}
+.reach a:hover{background:var(--raise)}
+.ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);transition:background-color .3s,color .3s,box-shadow .3s}
+.ic svg{width:21px;height:21px}
+.reach a:hover .ic{background:var(--ink);color:var(--bg);box-shadow:none}
+.rt b{display:block;font-size:13.5px;font-weight:600;color:var(--faint);letter-spacing:.01em}
+.rt span{display:block;font-size:clamp(17px,1.5vw,20px);font-weight:560;letter-spacing:-.015em;color:var(--ink);overflow-wrap:anywhere;margin-top:1px;transition:color .25s}
+.reach a:hover .rt span{color:var(--blue)}
+.go{width:18px;height:18px;color:var(--faint);transition:transform .45s var(--out),color .25s}
+.reach a:hover .go{transform:translate(3px,-3px);color:var(--blue)}
+.mailrow a{padding-right:130px}
+.copy{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 15px;
+  font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;cursor:pointer;transition:border-color .25s,color .25s,background-color .25s}
+.copy:hover{border-color:color-mix(in srgb,var(--ink) 35%,transparent)}
+.copy svg{width:16px;height:16px}
+.copy .c2{display:none}
+.copy[data-done]{color:var(--green);border-color:color-mix(in srgb,var(--green) 45%,transparent)}
+.copy[data-done] .c1{display:none}.copy[data-done] .c2{display:block}
+@media(max-width:620px){.reach a{gap:14px;grid-template-columns:44px minmax(0,1fr) auto}.ic{width:44px;height:44px}.rt span{font-size:16px}.mailrow a{padding-right:14px}.copy{display:none}}
 .fine{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:clamp(72px,12vh,112px);padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--faint)}
 .fine time{margin-left:6px;color:var(--soft)}
 
