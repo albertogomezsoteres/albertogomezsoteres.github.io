@@ -27,7 +27,6 @@
   <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 16 16 8M9.5 8H16v6.5"/></symbol>
 </svg>
 <a class="skip" href="#projects">Skip to projects</a>
-<div class="spot" aria-hidden="true"></div>
 
 <div class="page">
   <header class="side">
@@ -42,6 +41,8 @@
       <a href="#about" class="on"><i></i>About</a>
       <a href="#projects"><i></i>Projects</a>
       <a href="#experience"><i></i>Experience</a>
+      <a href="#education"><i></i>Education</a>
+      <a href="#contact"><i></i>Contact</a>
     </nav>
 
     <div class="links in" style="--d:7">
@@ -56,17 +57,17 @@
 
   <main id="top">
     <section id="about" class="in" style="--d:5">
-      <h2>About</h2>
+      <h2 class="sh">About</h2>
       <p>I'm a Master of Engineering student in Artificial Intelligence at Duke University, originally from Madrid, where I studied Computer Engineering.</p>
       <p>Most of my work is about AI that people can rely on: agents that work in teams, guardrails that stop a model from giving wrong or unsafe answers, and ways to look inside a model to understand what it's doing. I like taking a project all the way, from the first experiment to a demo anyone can try.</p>
       <p>Next semester I'll be working with <b>Empirical Machines</b> on AI agents for chemistry, and I'm looking for a <b>Summer 2027 internship</b> in AI engineering or research.</p>
     </section>
 
     <section id="projects">
-      <h2>Projects</h2>
+      <h2 class="sh">Projects</h2>
       <ol class="cards">
         <li class="card reveal">
-          <div class="meta">2026</div>
+          <div class="meta">2026<span>Research project</span></div>
           <div>
             <h3><a href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Outbreak <svg><use href="#i-out"/></svg></a></h3>
             <p>When AI agents work as a team and share notes, one bad tip from a teammate can spread to the rest. I built a benchmark to measure how it spreads, and a filter that blocks risky messages without getting in the way of the team's real work.</p>
@@ -75,7 +76,7 @@
           </div>
         </li>
         <li class="card reveal">
-          <div class="meta">2026</div>
+          <div class="meta">2026<span>Course project, Duke</span></div>
           <div>
             <h3><a href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Probity <svg><use href="#i-out"/></svg></a></h3>
             <p>Language models often drop a correct answer when a user insists it's wrong. Probity reads the model's internal signals to tell when it's saying something it doesn't actually believe, and blocks that answer before the user sees it.</p>
@@ -84,19 +85,21 @@
           </div>
         </li>
         <li class="card reveal">
-          <div class="meta">2026</div>
+          <div class="meta">2026<span>Hackathon</span></div>
           <div>
             <h3><a href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">NeuroCue <svg><use href="#i-out"/></svg></a></h3>
-            <p>A speech-therapy assistant for people with aphasia after a stroke. An AI agent chooses each exercise, and a clinician can correct it with just a few examples. I built the first version of the agent and the correction feature. Winner of the Health Track at the Triangle AI Hackathon, with a team of four.</p>
+            <p class="badge">Winner, Health Track, Triangle AI Hackathon</p>
+            <p>A speech-therapy assistant for people with aphasia after a stroke. An AI agent chooses each exercise, and a clinician can correct it with just a few examples. In a team of four, I built the first version of the agent and the correction feature.</p>
             <ul class="tags"><li>Reinforcement learning</li><li>Human feedback</li><li>FastAPI</li></ul>
             <div class="more"><a class="u" href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/burakdon/neurocue" target="_blank" rel="noopener">Code</a></div>
           </div>
         </li>
         <li class="card reveal">
-          <div class="meta">2026</div>
+          <div class="meta">2026<span>Bachelor's thesis</span></div>
           <div>
             <h3><a href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">VisionLeader <svg><use href="#i-out"/></svg></a></h3>
-            <p>A voice app that guides blind students around campus. It reads room signs from photos with a vision-language model and plans the route step by step. My bachelor's thesis, graded 10/10 with the highest distinction.</p>
+            <p class="badge">Graded 10/10 with highest distinction</p>
+            <p>A voice app that guides blind students around campus. It reads room signs from photos with a vision-language model and plans the route step by step. Built as my bachelor's thesis.</p>
             <ul class="tags"><li>Computer vision</li><li>Speech recognition</li><li>Planning</li><li>Flutter</li></ul>
             <div class="more"><a class="u" href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -106,17 +109,17 @@
     </section>
 
     <section id="experience">
-      <h2>Experience</h2>
+      <h2 class="sh">Experience</h2>
       <ol class="cards">
         <li class="card reveal">
-          <div class="meta">Jan – May 2027</div>
+          <div class="meta">2027<span>Jan – May</span></div>
           <div>
             <h3>AI Engineer, Industry Capstone <span class="co">Empirical Machines</span></h3>
             <p>Incoming. Building benchmarks and training environments to test and improve AI agents that predict chemical reactions.</p>
           </div>
         </li>
         <li class="card reveal">
-          <div class="meta">Jun – Aug 2025</div>
+          <div class="meta">2025<span>Jun – Aug</span></div>
           <div>
             <h3>Data Analytics Intern <span class="co">Eli Lilly and Company</span></h3>
             <p>Moved the monitoring of six drug manufacturing processes to a new analytics platform, and automated validation documents with Python. Kinsale, Ireland.</p>
@@ -125,30 +128,33 @@
         </li>
       </ol>
 
-      <h2 class="sub">Education</h2>
+    </section>
+
+    <section id="education">
+      <h2 class="sh">Education</h2>
       <ol class="cards">
         <li class="card reveal">
-          <div class="meta">2026 – 2027</div>
+          <div class="meta">2026 – 2027<span>Durham, NC</span></div>
           <div>
             <h3>Duke University <span class="co">MEng in Artificial Intelligence for Product Innovation</span></h3>
           </div>
         </li>
         <li class="card reveal">
-          <div class="meta">2022 – 2026</div>
+          <div class="meta">2022 – 2026<span>Madrid</span></div>
           <div>
-            <h3>Universidad Francisco de Vitoria <span class="co">BSc in Computer Engineering, Madrid</span></h3>
+            <h3>Universidad Francisco de Vitoria <span class="co">BSc in Computer Engineering</span></h3>
             <p>Bilingual program. Academic excellence scholarships and a top-graded bachelor's thesis.</p>
           </div>
         </li>
       </ol>
     </section>
 
-    <footer>
-      <h2>Contact</h2>
+    <section id="contact">
+      <h2 class="sh">Contact</h2>
       <p class="hello">Have a role or a project in mind? I'd like to hear about it.</p>
       <a class="mailbig" href="mailto:alberto.gomezsoteres@duke.edu"><span>alberto.gomezsoteres@duke.edu</span><svg><use href="#i-out"/></svg></a>
-      <div class="fine"><span>© 2026 Alberto Gómez Soteres</span><span>Durham, NC <time id="clock" class="num"></time></span></div>
-    </footer>
+    </section>
+    <footer class="fine"><span>© 2026 Alberto Gómez Soteres</span><span>Durham, NC <time id="clock" class="num"></time></span></footer>
   </main>
 </div>
 

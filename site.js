@@ -1,6 +1,5 @@
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   // Left rail: highlight the section currently in view.
   const links = [...document.querySelectorAll('.toc a')];
@@ -25,24 +24,11 @@
   }), { rootMargin: '0px 0px -8% 0px' });
   setTimeout(() => document.querySelectorAll('.reveal').forEach(el => rev.observe(el)), reduce ? 0 : 750);
 
-  // Pointer light: one wash on the page, and a softer one inside the hovered card.
-  if (fine && !reduce) {
-    const spot = document.querySelector('.spot');
-    let raf = 0, x = 0, y = 0;
-    addEventListener('pointermove', e => {
-      x = e.clientX; y = e.clientY;
-      if (!raf) raf = requestAnimationFrame(() => {
-        spot.style.setProperty('--x', x + 'px'); spot.style.setProperty('--y', y + 'px');
-        spot.classList.add('on'); raf = 0;
-      });
-    }, { passive: true });
-    document.addEventListener('pointerleave', () => spot.classList.remove('on'));
-    document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => {
-      const r = c.getBoundingClientRect();
-      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    }));
-  }
+  // Section titles draw their rule the first time each section comes into view.
+  const lit = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('lit'); lit.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -20% 0px' });
+  setTimeout(() => document.querySelectorAll('main section').forEach(s => lit.observe(s)), reduce ? 0 : 600);
 
   // Local time in Durham, for the footer.
   const clock = document.getElementById('clock');
