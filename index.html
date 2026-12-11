@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alberto Gómez Soteres</title>
 <meta name="claude:search" content="A personal portfolio website for an AI engineering student. A fixed left column holds his name, role, short pitch, section navigation and links; the right column scrolls through an about paragraph, four projects described in plain language with technology tags and demo or code links, experience and education. Minimal white layout with navy text and one blue accent, in the style of a professional developer portfolio.">
-<meta name="description" content="Alberto Gómez Soteres, AI engineering student at Duke University working on LLM agents, AI safety and evaluation.">
+<meta name="description" content="Alberto Gómez Soteres, AI engineering student at Duke University building LLM agents, AI safety tools and evaluations.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c1420" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=202612111142">
+<link rel="stylesheet" href="site.css?v=202612111147">
 <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
@@ -37,7 +37,7 @@
       <img class="me in" style="--d:0" src="photo.webp" width="240" height="240" alt="Alberto Gómez Soteres">
       <h1><a href="#top" aria-label="Alberto Gómez Soteres"><span class="w"><span style="--i:0">Alberto</span></span> <span class="w"><span style="--i:1">Gómez</span></span> <span class="w"><span style="--i:2">Soteres</span></span></a></h1>
       <p class="role in" style="--d:3">AI engineering student at Duke University</p>
-      <p class="pitch in" style="--d:4">I work on LLM agents, AI safety and evaluation.</p>
+      <p class="pitch in" style="--d:4">I build LLM agents, AI safety tools and the evaluations that show whether they work.</p>
       <p class="status in" style="--d:5"><i></i>Open to Summer 2027 internships</p>
     </div>
 
@@ -59,9 +59,9 @@
   <main id="top">
     <section id="about" class="in" style="--d:5">
       <h2 class="sh">About</h2>
-      <p>I'm from Madrid, where I studied Computer Engineering, and I'm now doing an MEng in AI at Duke.</p>
-      <p>Lately I've been working on what happens when AI agents work as a team, how to tell when a model doesn't believe its own answer, and how to let experts correct an AI with just a few examples. Before Duke, I built a voice assistant for blind students as my thesis and spent a summer at Eli Lilly working with manufacturing data.</p>
-      <p>Next semester I'm doing my capstone with <b>Empirical Machines</b>, building tests for AI agents in chemistry. I'm looking for a <b>Summer 2027 internship</b> in AI engineering or research.</p>
+      <p>I'm an AI engineering student at Duke University, pursuing an MEng in Artificial Intelligence after earning my degree in Computer Engineering in Madrid, where my bachelor's thesis received a perfect 10/10 with the highest distinction.</p>
+      <p>I love building AI systems that hold up in the real world, and proving it with careful experiments. This year that has meant studying how unsafe advice spreads through teams of AI agents, detecting when a language model says something it doesn't actually believe, and teaching an AI speech therapist to learn from a clinician's corrections. Before Duke, I built a neuro-symbolic navigation app that guides blind and low-vision people through buildings, and spent a summer at Eli Lilly building monitoring tools for drug manufacturing.</p>
+      <p>Next semester I'm joining <b>Empirical Machines</b> for my industry capstone, building benchmarks and reinforcement-learning environments for AI agents in chemistry. I'm looking for a <b>Summer 2027 internship</b> in AI engineering or research.</p>
       <p>Outside of class I'm a big football fan, which is how I ended up building a search engine for football shots.</p>
     </section>
 
@@ -72,7 +72,7 @@
           <div class="meta">2026<span>Research project</span></div>
           <div>
             <h3><a href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Outbreak <svg><use href="#i-out"/></svg></a></h3>
-            <p>When AI agents work as a team and share notes, one bad tip from a teammate can spread to the rest. I built a benchmark to measure how it spreads, and a filter that blocks risky messages without getting in the way of the team's real work.</p>
+            <p>When AI agents work as a team and share notes, a single bad tip can spread like a virus. I designed a preregistered benchmark with more than 21,000 agent runs across five models from OpenAI, Meta and Google to measure how unsafe advice spreads, and trained a filter that stops it without slowing down the team's real work.</p>
             <ul class="tags"><li>LLM agents</li><li>AI safety</li><li>PyTorch</li><li>scikit-learn</li></ul>
             <div class="more"><a class="u" href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/outbreak" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -81,7 +81,7 @@
           <div class="meta">2026<span>Course project, Duke</span></div>
           <div>
             <h3><a href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Probity <svg><use href="#i-out"/></svg></a></h3>
-            <p>Language models often drop a correct answer when a user insists it's wrong. Probity reads the model's internal signals to tell when it's saying something it doesn't actually believe, and blocks that answer before the user sees it.</p>
+            <p>Language models often abandon a correct answer the moment a user pushes back. Probity reads the model's internal activations to detect when it's saying something it doesn't actually believe, and blocks that answer before it reaches the user. Shipped as a tested Python library with a live demo.</p>
             <ul class="tags"><li>Interpretability</li><li>Gemma 2</li><li>Hugging Face</li><li>Explainable AI</li></ul>
             <div class="more"><a class="u" href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/probity" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -91,8 +91,8 @@
           <div>
             <h3><a href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">NeuroCue <svg><use href="#i-out"/></svg></a></h3>
             <p class="badge">Winner, Health Track, Triangle AI Hackathon</p>
-            <p>A speech-therapy assistant for people with aphasia after a stroke. An AI agent chooses each exercise, and a clinician can correct it with just a few examples. In a team of four, I built the first version of the agent and the correction feature.</p>
-            <ul class="tags"><li>Reinforcement learning</li><li>Human feedback</li><li>FastAPI</li></ul>
+            <p>A speech-therapy assistant for people living with aphasia. A reinforcement-learning agent chooses each exercise for the patient, and clinicians can correct its decisions with just a few examples. On a team of four, I built the first version of the RL agent and the clinician-correction feature that powers the final system.</p>
+            <ul class="tags"><li>Reinforcement learning</li><li>Learning from feedback</li><li>FastAPI</li></ul>
             <div class="more"><a class="u" href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/burakdon/neurocue" target="_blank" rel="noopener">Code</a></div>
           </div>
         </li>
@@ -101,8 +101,8 @@
           <div>
             <h3><a href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">VisionLeader <svg><use href="#i-out"/></svg></a></h3>
             <p class="badge">Graded 10/10 with highest distinction</p>
-            <p>A voice app that guides blind students around campus. It reads room signs from photos with a vision-language model and plans the route step by step.</p>
-            <ul class="tags"><li>Computer vision</li><li>Speech recognition</li><li>Planning</li><li>Flutter</li></ul>
+            <p>A voice-first mobile app that guides blind and low-vision people through buildings, door to door. It understands spoken requests on the device, reads room signs and elevators from photos with a vision-language model, and computes provably optimal routes with a classical planner, combining neural perception with symbolic reasoning.</p>
+            <ul class="tags"><li>Neuro-symbolic AI</li><li>Computer vision</li><li>Speech recognition</li><li>Flutter</li></ul>
             <div class="more"><a class="u" href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">Code</a></div>
           </div>
         </li>
@@ -111,17 +111,17 @@
       <ul class="mini">
         <li class="reveal">
           <div class="mt"><b>Classical Music ML</b><span class="pill">1st place</span></div>
-          <p>Predicted which orchestra patrons would buy a season subscription with simple models and careful cross-validation. Won the class Kaggle competition at Duke.</p>
+          <p>Predicted which orchestra patrons would buy a season subscription, winning the class Kaggle competition at Duke with simple, carefully validated models.</p>
           <div class="ml"><a class="u" href="https://github.com/albertogomezsoteres/kaggle-classical-music-ml" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Football Moments Search</b></div>
-          <p>Search 8,821 football shots in plain English, like "headed goal from a corner", using text embeddings and a vector database.</p>
+          <p>Search 8,821 football shots in plain English, like "headed goal from a corner", powered by text embeddings and a vector database, with a live demo anyone can try.</p>
           <div class="ml"><a class="u" href="https://huggingface.co/spaces/alexalber/football-moments-search" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/semantic-search-app" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Screening Talk</b></div>
-          <p>A patient decision aid built on a cloud ML pipeline, with versioned data, experiment tracking and an API on Google Cloud Run. Team of two.</p>
+          <p>A patient decision aid running on a reproducible cloud ML pipeline: versioned data, experiment tracking and an API deployed on Google Cloud Run. Built with a teammate.</p>
           <div class="ml"><a class="u" href="https://screening-talk.streamlit.app" target="_blank" rel="noopener">Live app</a><a class="u" href="https://github.com/samuelmteshome/screening-talk-510-project-3" target="_blank" rel="noopener">Code</a></div>
         </li>
       </ul>
@@ -135,14 +135,14 @@
           <div class="meta">2027<span>Jan – May</span></div>
           <div>
             <h3>Industry Capstone Project <span class="co">Empirical Machines</span></h3>
-            <p>Incoming. Building benchmarks and training environments to test and improve AI agents that predict chemical reactions.</p>
+            <p>Incoming. Building benchmarks and reinforcement-learning environments to evaluate and improve AI agents that predict chemical reactions.</p>
           </div>
         </li>
         <li class="card reveal">
           <div class="meta">2025<span>Jun – Aug</span></div>
           <div>
             <h3>Data Analytics Intern <span class="co">Eli Lilly and Company</span></h3>
-            <p>Moved the monitoring of six drug manufacturing processes to a new analytics platform, and automated validation documents with Python. Kinsale, Ireland.</p>
+            <p>Migrated equipment monitoring for six drug manufacturing processes to Seeq, building 100+ charts that help engineers catch process deviations faster, and automated validation documentation with Python. Kinsale, Ireland.</p>
             <ul class="tags"><li>Python</li><li>Seeq</li><li>Scrum</li></ul>
           </div>
         </li>
@@ -163,7 +163,7 @@
           <div class="meta">2022 – 2026<span>Madrid</span></div>
           <div>
             <h3>Universidad Francisco de Vitoria <span class="co">BSc in Computer Engineering</span></h3>
-            <p>Bilingual program. Academic excellence scholarships and a top-graded bachelor's thesis.</p>
+            <p>Bilingual program. GPA 8.72/10, honors in 8 courses, academic excellence scholarships, and a bachelor's thesis graded 10/10 with the highest distinction.</p>
           </div>
         </li>
       </ol>
@@ -171,7 +171,7 @@
 
     <section id="contact">
       <h2 class="sh">Contact</h2>
-      <p class="hello">I'm looking for a Summer 2027 internship in AI engineering or research. Email is the quickest way to reach me.</p>
+      <p class="hello">I'm looking for a Summer 2027 internship in AI engineering or research. If you're working on something interesting, I'd love to hear from you.</p>
       <ul class="reach">
         <li class="mailrow">
           <a href="mailto:alberto.gomezsoteres@duke.edu">
@@ -186,6 +186,6 @@
   </main>
 </div>
 
-<script src="site.js?v=202612111142" defer></script>
+<script src="site.js?v=202612111147" defer></script>
 </body>
 </html>
