@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=202612111212">
+<link rel="stylesheet" href="site.css?v=202612111213">
 <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
@@ -73,8 +73,8 @@
           <div class="meta">2026<span>Research project</span></div>
           <div>
             <h3><a href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Outbreak <svg><use href="#i-out"/></svg></a></h3>
-            <p>When AI agents work as a team and share notes, a single bad tip can spread like a virus. I designed a preregistered benchmark with more than 21,000 agent runs across five models from OpenAI, Meta and Google to measure how unsafe advice spreads, and trained a filter that stops it without slowing down the team's real work.</p>
-            <ul class="tags"><li>LLM agents</li><li>AI safety</li><li>PyTorch</li><li>Transformers</li></ul>
+            <p>A preregistered research benchmark investigating how unsafe advice spreads through teams of LLM agents. I ran more than 21,000 agent episodes across five models from OpenAI, Meta, and Google, and developed a learned guardrail that reduces unsafe behavior while preserving task performance.</p>
+            <ul class="tags"><li>LLM agents</li><li>AI evaluation</li><li>AI safety</li><li>PyTorch</li><li>Transformers</li></ul>
             <div class="more"><a class="u" href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/outbreak" target="_blank" rel="noopener">Code</a></div>
           </div>
         </li>
@@ -82,7 +82,7 @@
           <div class="meta">2026<span>Course project, Duke</span></div>
           <div>
             <h3><a href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Probity <svg><use href="#i-out"/></svg></a></h3>
-            <p>Language models often abandon a correct answer the moment a user pushes back. Probity reads the model's internal activations to detect when it's saying something it doesn't actually believe, and blocks that answer before it reaches the user. Shipped as a tested Python library with a live demo.</p>
+            <p>An interpretability-based guardrail that detects when language models abandon correct answers under user pressure. Using linear probes trained on the model's internal activations, Probity cut wrong answers after user pushback from 29.9% to 4.2% in my evaluation. Released as a tested Python library with an interactive demo.</p>
             <ul class="tags"><li>Interpretability</li><li>LLM guardrails</li><li>PyTorch</li><li>Hugging Face</li></ul>
             <div class="more"><a class="u" href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/probity" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -91,8 +91,8 @@
           <div class="meta">2026<span>Hackathon</span></div>
           <div>
             <h3><a href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">NeuroCue <svg><use href="#i-out"/></svg></a></h3>
-            <p class="badge">Winner, Health Track, Triangle AI Hackathon</p>
-            <p>A speech-therapy assistant for people living with aphasia. A reinforcement-learning agent chooses each exercise for the patient, and clinicians can correct its decisions with just a few examples. On a team of four, I built the first version of the RL agent and the clinician-correction feature that powers the final system.</p>
+            <p class="badge">Health Track winner and 3rd overall, Triangle AI Hackathon</p>
+            <p>An adaptive speech-therapy assistant for people with aphasia, combining reinforcement learning with clinician feedback to personalize exercises. As part of a four-person team, I developed the initial reinforcement learning agent and the clinician feedback mechanism.</p>
             <ul class="tags"><li>Reinforcement learning</li><li>Preference learning</li><li>Stable-Baselines3</li><li>FastAPI</li></ul>
             <div class="more"><a class="u" href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/burakdon/neurocue" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -102,7 +102,7 @@
           <div>
             <h3><a href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">VisionLeader <svg><use href="#i-out"/></svg></a></h3>
             <p class="badge">Graded 10/10 with highest distinction</p>
-            <p>A voice-first mobile app that guides blind and low-vision people through buildings, door to door. It understands spoken requests on the device, reads room signs and elevators from photos with a vision-language model, and computes provably optimal routes with a classical planner, combining neural perception with symbolic reasoning.</p>
+            <p>A voice-first mobile app that helps blind and low-vision users navigate indoor environments. It combines on-device speech recognition, vision-language models, and symbolic planning to generate optimal routes, integrating several AI models into one end-to-end product.</p>
             <ul class="tags"><li>Neuro-symbolic AI</li><li>Automated planning (PDDL)</li><li>Vision-language models</li><li>Whisper</li><li>Flutter</li></ul>
             <div class="more"><a class="u" href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -112,17 +112,17 @@
       <ul class="mini">
         <li class="reveal">
           <div class="mt"><b>Classical Music ML</b><span class="pill">1st place</span></div>
-          <p>Predicted which orchestra patrons would buy a season subscription, winning the class Kaggle competition at Duke with simple, carefully validated models.</p>
+          <p>A machine learning project predicting season subscription purchases among orchestra patrons. Won first place in a class Kaggle competition at Duke through model selection and careful validation.</p>
           <div class="ml"><a class="u" href="https://github.com/albertogomezsoteres/kaggle-classical-music-ml" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Football Moments Search</b></div>
-          <p>Search 8,821 football shots in plain English, like "headed goal from a corner", powered by text embeddings and a vector database, with a live demo anyone can try.</p>
+          <p>A semantic search engine for 8,821 football shots, enabling natural-language queries through text embeddings and vector similarity search. Available as an interactive web app.</p>
           <div class="ml"><a class="u" href="https://huggingface.co/spaces/alexalber/football-moments-search" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/semantic-search-app" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Screening Talk</b></div>
-          <p>A patient decision aid running on a reproducible cloud ML pipeline: versioned data, experiment tracking and an API deployed on Google Cloud Run. Built with a teammate.</p>
+          <p>A patient decision-support app built on a reproducible cloud machine learning pipeline, with data versioning, experiment tracking, and an API deployed on Google Cloud Run. Developed as part of a two-person team.</p>
           <div class="ml"><a class="u" href="https://screening-talk.streamlit.app" target="_blank" rel="noopener">Live app</a><a class="u" href="https://github.com/samuelmteshome/screening-talk-510-project-3" target="_blank" rel="noopener">Code</a></div>
         </li>
       </ul>
@@ -136,15 +136,15 @@
           <div class="meta">2027<span>Jan - May</span></div>
           <div>
             <h3>Industry Capstone Project <span class="co">Empirical Machines</span></h3>
-            <p>Incoming. Building benchmarks and reinforcement-learning environments to evaluate and improve AI agents that predict chemical reactions.</p>
+            <p>Incoming. Developing benchmarks and reinforcement learning environments to evaluate and improve AI agents for chemical reaction prediction.</p>
           </div>
         </li>
         <li class="card reveal">
           <div class="meta">2025<span>Jun - Aug</span></div>
           <div>
             <h3>Data Analytics Intern <span class="co">Eli Lilly and Company</span></h3>
-            <p>Migrated equipment monitoring for six drug manufacturing processes to Seeq, building 100+ charts that help engineers catch process deviations faster, and automated validation documentation with Python. Kinsale, Ireland.</p>
-            <ul class="tags"><li>Python</li><li>Seeq</li><li>Scrum</li></ul>
+            <p>Migrated equipment monitoring across six pharmaceutical manufacturing processes to Seeq, building more than 100 monitoring charts and automating validation documentation with Python. Worked with engineering and data analytics teams in an Agile environment. Kinsale, Ireland.</p>
+            <ul class="tags"><li>Python</li><li>Data analytics</li><li>Seeq</li><li>Scrum</li></ul>
           </div>
         </li>
       </ol>
@@ -157,14 +157,14 @@
         <li class="card reveal">
           <div class="meta">2026 - 2027<span>Durham, NC</span></div>
           <div>
-            <h3>Duke University <span class="co">MEng in Artificial Intelligence for Product Innovation</span></h3>
+            <h3>Duke University <span class="co">Master of Engineering in Artificial Intelligence for Product Innovation</span></h3>
           </div>
         </li>
         <li class="card reveal">
           <div class="meta">2022 - 2026<span>Madrid</span></div>
           <div>
-            <h3>Universidad Francisco de Vitoria <span class="co">BSc in Computer Engineering</span></h3>
-            <p>Bilingual program. GPA 8.72/10, honors in 8 courses, academic excellence scholarships, and a bachelor's thesis graded 10/10 with the highest distinction.</p>
+            <h3>Universidad Francisco de Vitoria <span class="co">Bachelor of Science in Computer Engineering</span></h3>
+            <p>Bilingual program. GPA 8.72/10, honors in eight courses, academic excellence scholarships, and a bachelor's thesis graded 10/10 with the highest distinction.</p>
           </div>
         </li>
       </ol>
@@ -172,7 +172,7 @@
 
     <section id="contact">
       <h2 class="sh">Contact</h2>
-      <p class="hello">I'm looking for a Summer 2027 internship in AI engineering, machine learning, or applied AI research. If you're working on something interesting, I'd love to hear from you.</p>
+      <p class="hello">I'm currently looking for Summer 2027 internship opportunities in AI engineering, machine learning, or applied AI research. Feel free to reach out!</p>
       <ul class="reach">
         <li class="mailrow">
           <a href="mailto:alberto.gomezsoteres@duke.edu">
@@ -187,6 +187,6 @@
   </main>
 </div>
 
-<script src="site.js?v=202612111212" defer></script>
+<script src="site.js?v=202612111213" defer></script>
 </body>
 </html>
