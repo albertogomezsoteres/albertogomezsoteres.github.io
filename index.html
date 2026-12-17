@@ -36,7 +36,7 @@
     <div>
       <img class="me in" style="--d:0" src="photo.webp" width="240" height="240" alt="Alberto Gómez Soteres">
       <h1><a href="#top" aria-label="Alberto Gómez Soteres"><span class="w"><span style="--i:0">Alberto</span></span> <span class="w"><span style="--i:1">Gómez</span></span> <span class="w"><span style="--i:2">Soteres</span></span></a></h1>
-      <p class="role in" style="--d:3">Master's student in AI at Duke University</p>
+      <p class="role in" style="--d:3">MEng student in AI at Duke University</p>
       <p class="pitch in" style="--d:4">I build and evaluate AI systems, with a focus on LLM safety, agents, and interpretability.</p>
       <p class="status in" style="--d:5"><i></i>Open to Summer 2027 internships</p>
     </div>
@@ -60,7 +60,7 @@
     <section id="about" class="in" style="--d:5">
       <h2 class="sh">About</h2>
       <p>I'm a graduate student at Duke University, pursuing a Master of Engineering in Artificial Intelligence for Product Innovation. I previously completed a bachelor's degree in Computer Engineering in Madrid, where my thesis earned a 10/10 with the highest distinction.</p>
-      <p>My research focuses on LLM safety, agentic systems, evaluation, and interpretability.</p>
+      <p>My interests span machine learning, LLM agents, reinforcement learning, interpretability, and multimodal AI. I enjoy building AI systems, experimenting with new ideas, and evaluating how well they work in practice.</p>
       <p>Before Duke, I was a Data Analytics Intern on the Tech@Lilly team at <b>Eli Lilly</b>. In Spring 2027, I'll join <b>Empirical Machines</b> for my industry capstone.</p>
     </section>
 
@@ -71,8 +71,8 @@
           <div class="meta">2026<span>Explainable AI, Duke</span></div>
           <div>
             <h3><a href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Outbreak <svg><use href="#i-out"/></svg></a></h3>
-            <p>A preregistered, reproducible benchmark on how unsafe advice spreads through teams of LLM agents. I ran more than 21,000 agent episodes across five models from OpenAI, Meta, and Google, and built a learned guardrail that reduces unsafe behavior while preserving task performance.</p>
-            <ul class="tags"><li>LLM agents</li><li>AI evaluation</li><li>AI safety</li><li>PyTorch</li><li>Transformers</li></ul>
+            <p>A preregistered, reproducible benchmark on how unsafe advice spreads through teams of LLM agents. Across 21,686 episodes and five models, a single unsafe tip raised rule-breaking in gpt-oss-20b from 4% to 79%. I also trained a guardrail that cut violations from 7.9 to 0.1 per team while still completing 81% of solvable tasks.</p>
+            <ul class="tags"><li>LLM agents</li><li>AI evaluation</li><li>AI safety</li><li>Statistical analysis</li><li>PyTorch</li><li>Transformers</li></ul>
             <div class="more"><a class="u" href="https://albertogomezsoteres.github.io/outbreak/" target="_blank" rel="noopener">Interactive study</a><a class="u" href="https://github.com/albertogomezsoteres/outbreak" target="_blank" rel="noopener">Code</a></div>
           </div>
         </li>
@@ -80,7 +80,7 @@
           <div class="meta">2026<span>Explainable AI, Duke</span></div>
           <div>
             <h3><a href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Probity <svg><use href="#i-out"/></svg></a></h3>
-            <p>An interpretability-based guardrail that detects when language models abandon correct answers under user pressure. Using linear probes trained on Gemma's internal activations, Probity reduced errors after user pushback from 29.9% to 4.2% while preserving valid corrections. Released as a tested Python library with an interactive demo.</p>
+            <p>An interpretability-based guardrail that detects when language models abandon correct answers under user pressure. Using linear probes trained on Gemma's internal activations, Probity reduced errors after user pushback from 29.9% to 4.2% while still accepting 99.5% of valid corrections. Released as a tested Python library with an interactive demo.</p>
             <ul class="tags"><li>Interpretability</li><li>LLM guardrails</li><li>PyTorch</li><li>Hugging Face</li></ul>
             <div class="more"><a class="u" href="https://huggingface.co/spaces/alexalber/probity" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/probity" target="_blank" rel="noopener">Code</a></div>
           </div>
@@ -90,8 +90,8 @@
           <div>
             <h3><a href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">VisionLeader <svg><use href="#i-out"/></svg></a></h3>
             <p class="badge">Graded 10/10 with highest distinction</p>
-            <p>A mobile navigation app that helps blind and low-vision users navigate a university campus. It combines on-device speech recognition with Whisper, a vision-language model that reads room signs, and automated planning that computes optimal routes over a model of the campus, delivered as spoken step-by-step directions.</p>
-            <ul class="tags"><li>Neuro-symbolic AI</li><li>Automated planning (PDDL)</li><li>Vision-language models</li><li>Whisper</li><li>Flutter</li></ul>
+            <p>A mobile navigation app that helps blind and low-vision users navigate a university campus. It combines on-device speech recognition with Whisper, a vision-language model that reads room signs, and automated planning that computes optimal routes over a model of the campus, delivered as spoken step-by-step directions. I benchmarked seven vision-language models and eight speech recognition models, raising image-to-planner accuracy from 35% to 96% with a 0.28% word error rate. The system is backed by 134 automated tests and was evaluated in a usability study.</p>
+            <ul class="tags"><li>Neuro-symbolic AI</li><li>Automated planning (PDDL)</li><li>Vision-language models</li><li>Whisper</li><li>Flutter</li><li>FastAPI</li></ul>
             <div class="more"><a class="u" href="https://github.com/albertogomezsoteres/visionleader" target="_blank" rel="noopener">Code</a></div>
           </div>
         </li>
@@ -100,23 +100,33 @@
       <ul class="mini">
         <li class="reveal">
           <div class="mt"><b>NeuroCue</b><span class="pill">Health Track winner</span></div>
-          <p>Team project at the Triangle AI Hackathon (3rd overall): simulated aphasia patients, fitted to real speech data, used to train a reinforcement learning therapy agent.</p>
+          <p>Team project at the Triangle AI Hackathon (3rd overall): an adaptive aphasia therapy agent combining simulated patients fitted to real speech data, an online learning bandit, and reinforcement learning.</p>
           <div class="ml"><a class="u" href="https://burakdon.github.io/neurocue/" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/burakdon/neurocue" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Classical Music ML</b><span class="pill">1st place</span></div>
-          <p>Predicted season subscription purchases among orchestra patrons, winning a class Kaggle competition at Duke with a private leaderboard AUROC of 0.989.</p>
+          <p>Predicted season subscription purchases among orchestra patrons through feature engineering and a systematic model comparison, winning a class Kaggle competition at Duke with a private leaderboard AUROC of 0.989.</p>
           <div class="ml"><a class="u" href="https://github.com/albertogomezsoteres/kaggle-classical-music-ml" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Football Moments Search</b></div>
-          <p>Natural-language search over 8,821 shots from six World Cups and European Championships, using text embeddings and ChromaDB.</p>
+          <p>Natural-language search over 8,821 shots from six World Cups and European Championships. Text embeddings, vector search with ChromaDB, and cross-encoder reranking raised nDCG@10 from 0.09 to 0.40.</p>
           <div class="ml"><a class="u" href="https://huggingface.co/spaces/alexalber/football-moments-search" target="_blank" rel="noopener">Live demo</a><a class="u" href="https://github.com/albertogomezsoteres/semantic-search-app" target="_blank" rel="noopener">Code</a></div>
         </li>
         <li class="reveal">
           <div class="mt"><b>Screening Talk</b></div>
-          <p>A patient decision-support app on a reproducible cloud ML pipeline, with MLflow tracking and a containerized FastAPI service on Google Cloud Run. Team of two.</p>
+          <p>A patient decision-support app on a reproducible cloud ML pipeline, with calibrated risk models, MLflow tracking, and a containerized FastAPI service on Google Cloud Run. Team of two.</p>
           <div class="ml"><a class="u" href="https://screening-talk.streamlit.app" target="_blank" rel="noopener">Live app</a><a class="u" href="https://github.com/samuelmteshome/screening-talk-510-project-3" target="_blank" rel="noopener">Code</a></div>
+        </li>
+        <li class="reveal">
+          <div class="mt"><b>Clinical Trial Success Prediction</b></div>
+          <p>Predicted clinical trial outcomes from tabular and text data, outperforming HINT's released predictions on the same Phase I test trials (0.700 vs. 0.635 average precision). Team of three.</p>
+          <div class="ml"><a class="u" href="https://github.com/vagizD/pharma" target="_blank" rel="noopener">Code</a></div>
+        </li>
+        <li class="reveal">
+          <div class="mt"><b>Hourly Temperature Forecasting</b></div>
+          <p>Developed the team's selected two-stage Lasso model, which beat boosting models and Prophet with a 4.2°F mean absolute error on a held-out 14-day hourly forecast. Team of three.</p>
+          <div class="ml"><a class="u" href="https://github.com/albertogomezsoteres/aipi520-project1-rdu-forecasting-Team5" target="_blank" rel="noopener">Code</a></div>
         </li>
       </ul>
       <a class="all u" href="https://github.com/albertogomezsoteres" target="_blank" rel="noopener">See all projects on GitHub <svg><use href="#i-out"/></svg></a>
@@ -129,14 +139,14 @@
           <div class="meta">2027<span>Jan - May</span></div>
           <div>
             <h3>Industry Capstone Project <span class="co">Empirical Machines</span></h3>
-            <p>Incoming. Planned scope: benchmarks and evaluation environments for AI agents that predict chemical reactions.</p>
+            <p>Incoming industry capstone at Duke University. Planned scope: benchmarks and evaluation environments for AI agents that predict chemical reactions.</p>
           </div>
         </li>
         <li class="card reveal">
           <div class="meta">2025<span>Jun - Aug</span></div>
           <div>
             <h3>Data Analytics Intern, Tech@Lilly <span class="co">Eli Lilly and Company</span></h3>
-            <p>Migrated equipment monitoring for six pharmaceutical manufacturing processes from PI Vision to Seeq, building more than 100 charts that track critical parameters against tolerance limits. Worked in Scrum sprints with engineering and data analytics teams. Kinsale, Ireland.</p>
+            <p>Migrated time-series equipment monitoring for six pharmaceutical manufacturing processes from PI Vision to Seeq, building more than 100 charts that track critical process parameters against tolerance limits. Collaborated with engineering and data analytics teams in Scrum sprints and presented the solution to Tech@Lilly leadership. Kinsale, Ireland.</p>
             <ul class="tags"><li>Python</li><li>Data analytics</li><li>Seeq</li><li>Scrum</li></ul>
           </div>
         </li>
@@ -151,7 +161,7 @@
           <div class="meta">2026 - 2027<span>Durham, NC</span></div>
           <div>
             <h3>Duke University <span class="co">Master of Engineering in Artificial Intelligence for Product Innovation</span></h3>
-            <p>Expected graduation: December 2027.</p>
+            <p>GPA 4.0/4.0. Expected graduation: December 2027.</p>
           </div>
         </li>
         <li class="card reveal">
